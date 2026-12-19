@@ -1,0 +1,4 @@
+split,clips,inputs,images,boxes,empty
+train,61,425,1654,1460,218
+val,15,86,86,82,9
+test,20,175,175,182,7

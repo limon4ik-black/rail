@@ -1,0 +1,24 @@
+{
+  "val": {
+    "metrics/precision(B)": 0.46128656435881793,
+    "metrics/recall(B)": 0.4084507042253521,
+    "metrics/mAP50(B)": 0.3783962484430467,
+    "metrics/mAP50-95(B)": 0.14890478547308006,
+    "metrics/precision(M)": 0.41715685417753434,
+    "metrics/recall(M)": 0.30633802816901406,
+    "metrics/mAP50(M)": 0.21535779173321062,
+    "metrics/mAP50-95(M)": 0.05596693286486722,
+    "fitness": 0.2048717183379473
+  },
+  "test": {
+    "metrics/precision(B)": 0.5609993202797249,
+    "metrics/recall(B)": 0.4283464566929134,
+    "metrics/mAP50(B)": 0.45085283367611484,
+    "metrics/mAP50-95(B)": 0.1866617219955181,
+    "metrics/precision(M)": 0.46513601083925404,
+    "metrics/recall(M)": 0.34488188976377954,
+    "metrics/mAP50(M)": 0.27699882897889383,
+    "metrics/mAP50-95(M)": 0.06932600307272344,
+    "fitness": 0.2559877250682415
+  }
+}

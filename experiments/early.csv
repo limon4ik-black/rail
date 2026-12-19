@@ -1,0 +1,4 @@
+model,train_images,val_images,test_images,input_px,test_precision,test_recall,test_mAP50,test_mAP50_95,source
+yolo11n,387,86,175,640,0.716,0.829,0.7781868891181524,0.41010143379853775,colab_test_log
+yolo11m,387,86,175,640,0.8100,0.7802,0.7805,0.4187,kaggle_test_report
+yolo11m,387,86,175,960,0.8185,0.8681,0.8349,0.4521,kaggle_test_report

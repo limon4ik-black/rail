@@ -23,3 +23,6 @@ kaggle.json
 .venv*/
 *.synctex.gz
 *.xdv
+prepared/
+dataset/images/
+dataset/labels/
