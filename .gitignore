@@ -25,4 +25,3 @@ kaggle.json
 *.xdv
 prepared/
 dataset/images/
-dataset/labels/
