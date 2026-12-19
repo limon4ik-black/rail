@@ -25,3 +25,6 @@ kaggle.json
 *.xdv
 prepared/
 dataset/images/
+/build/
+/dist/
+/.ci-fontcheck/
