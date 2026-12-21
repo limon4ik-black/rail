@@ -1,0 +1,8 @@
+% Системный Times New Roman, если доступен. Для Linux без него
+% в комплект входит метрически совместимый шрифт с кириллицей.
+\IfFontExistsTF{Times New Roman}{}{%
+  \setmainfont{LiberationSerif}[Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic, Ligatures=TeX]
+  \renewfontfamily\cyrillicfont{LiberationSerif}[Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic, Ligatures=TeX]
+  \renewfontfamily\cyrillicfontsf{LiberationSerif}[Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic]
+}
+\AtBeginDocument{\renewcommand{\refname}{ЛИТЕРАТУРА}}
