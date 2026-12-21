@@ -1,3 +1,0 @@
-train: images/train
-val: images/val
-names: [rail_switch]
